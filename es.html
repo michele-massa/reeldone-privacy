@@ -34,6 +34,7 @@
   <li>El texto de lo que dices, extraído del video para los subtítulos.</li>
   <li>El estilo que eliges: fuentes, colores, cortes, voz, efectos.</li>
   <li>Tu logo, si lo pones en el reel, y el título, si lo escribes tú.</li>
+  <li>El fotograma del reel que eliges para la portada, si quieres una foto distinta de las propuestas.</li>
   <li>Los datos técnicos necesarios para que el servicio funcione, como tu dirección IP y la hora de cada solicitud.</li>
   <li>Una cuenta anónima, que la app crea sola la primera vez que la abres: un código al azar, sin nombre ni email, que sirve para reconocer tu teléfono y contar los créditos que usas.</li>
   <li>Los datos de la suscripción que nos envía Google Play: el plan, los códigos de la compra y del pedido, la fecha de vencimiento y si estás en la prueba gratis. Nunca vemos los datos de tu tarjeta ni tu cuenta de Google.</li>
@@ -41,7 +42,7 @@
 <p>No necesitas darnos tu nombre, correo electrónico ni número de teléfono para usar la app.</p>
 <h2>Para qué los usamos</h2>
 <ul>
-  <li>Para editar el reel que nos pides: cortes, subtítulos, título, descripción y los efectos que activas. Es el servicio que pediste (contrato, art. 6.1.b del RGPD).</li>
+  <li>Para editar el reel que nos pides: cortes, subtítulos, título, descripción, portada y los efectos que activas. Es el servicio que pediste (contrato, art. 6.1.b del RGPD).</li>
   <li>Para gestionar tu suscripción y tus créditos del mes (contrato).</li>
   <li>Para mantener el servicio seguro y corregir errores, usando solo datos técnicos (interés legítimo, art. 6.1.f del RGPD).</li>
 </ul>
@@ -49,22 +50,24 @@
 <h2>Tu cara</h2>
 <p>El software localiza dónde está tu cara en la imagen solo para encuadrar el video, colocar el título debajo de tu mentón y, si eliges animaciones contigo en el círculo, mantenerte dentro del círculo. No reconoce quién eres y no guarda ningún dato sobre tu cara.</p>
 <p>Si activas el fondo desenfocado o el bronceado, el software de nuestro servidor localiza la silueta de la persona en cada fotograma, solo para desenfocar lo que hay detrás y dar un tono más cálido a la piel. Esto tampoco reconoce quién eres, y la silueta se elimina junto con el video.</p>
+<p>Para la portada, el software de nuestro servidor busca en el video los momentos en los que sales mejor: mira si tienes los ojos abiertos, si miras a la cámara, si sonríes y si la imagen es nítida. De esos fotogramas recorta a la persona para ponerla en la portada. Si eliges tú otro momento, la app envía al servidor solo ese fotograma. Esto tampoco reconoce quién eres, y no sirve para saber qué sientes.</p>
 <p>En tu teléfono, la app localiza la silueta de la persona en un fotograma de tu último video solo para mostrarte el fondo desenfocado y el bronceado en la vista previa. Lo hace tu teléfono: la imagen no se envía a nadie.</p>
 <h2>Quién más los trata en nuestro nombre</h2>
 <ul>
   <li>Hetzner Online GmbH, el proveedor de los servidores donde se hace la edición, ubicado en la Unión Europea.</li>
-  <li>Anthropic, cuyo modelo Claude escribe el título y la descripción. Solo recibe el texto de lo que dices (y el título, si lo escribes tú), nunca el video ni tu voz. Anthropic tiene su sede en Estados Unidos: la transferencia se basa en las cláusulas contractuales tipo aprobadas por la Comisión Europea, y los datos enviados de esta forma no se usan para entrenar sus modelos.</li>
+  <li>Anthropic, cuyo modelo Claude escribe el título, la descripción y las frases de la portada. Solo recibe el texto de lo que dices (y el título, si lo escribes tú), nunca el video ni tu voz. Anthropic tiene su sede en Estados Unidos: la transferencia se basa en las cláusulas contractuales tipo aprobadas por la Comisión Europea, y los datos enviados de esta forma no se usan para entrenar sus modelos.</li>
   <li>Google, para la suscripción a través de Google Play, según la política de privacidad de Google.</li>
   <li>Google, por la herramienta que localiza la silueta en tu teléfono (ML Kit): no recibe la imagen, solo datos técnicos sobre el uso de la herramienta, como el modelo del teléfono, la versión de la app, los tiempos y los errores.</li>
 </ul>
 <p>La transcripción se hace en nuestro propio servidor: tu voz no llega a nadie más.</p>
 <h2>Cuánto tiempo los conservamos</h2>
 <ul>
-  <li>Los videos y los reels (con la copia sin subtítulos y las palabras de los subtítulos) se quedan en el servidor solo durante la edición: los eliminamos en cuanto el reel llega a tu teléfono (o en cuanto falla la edición) y, en cualquier caso, en un plazo de 7 días si no lo descargas.</li>
+  <li>Los videos y los reels (con la copia sin subtítulos, las palabras de los subtítulos y las fotos para la portada) se quedan en el servidor solo durante la edición: los eliminamos en cuanto el reel llega a tu teléfono (o en cuanto falla la edición) y, en cualquier caso, en un plazo de 7 días si no lo descargas.</li>
   <li>El texto de lo que dices, el título, el logo y las opciones de edición se eliminan junto con el video. Anthropic, en cambio, conserva durante 30 días el texto que recibe y la respuesta de su modelo, por motivos de seguridad, y después los elimina automáticamente. Solo los conserva más tiempo si sus controles automáticos detectan un posible abuso o si la ley lo exige.</li>
+  <li>El fotograma que eliges para la portada se elimina del servidor en cuanto la foto está lista, a los pocos segundos.</li>
   <li>Los datos técnicos se eliminan a los 30 días.</li>
   <li>La cuenta anónima, los créditos usados y los datos de la suscripción se conservan mientras uses ReelDone, porque sirven para contar los créditos y reconocer la suscripción. Si quieres que los eliminemos, escribe a <a href="mailto:info@bluetechlab.it">info@bluetechlab.it</a> con el código de cuenta que aparece en el Perfil de la app: eliminamos la cuenta y todos sus reels. Solo queda el número de créditos ya usados con la suscripción, junto al número de pedido de la compra; en las copias de seguridad los datos desaparecen en un máximo de 14 días. La suscripción se cancela desde Google Play.</li>
-  <li>En tu teléfono se quedan tus reels con sus videos originales (para que puedas rehacerlos) y, en los reels editados por el servidor, una copia sin subtítulos con las palabras de los subtítulos (para que puedas corregirlos), tu estilo y un fotograma de tu último video con su silueta (para la vista previa del estilo). Puedes eliminar un reel cuando quieras con el botón «Eliminar»: su video original y la copia sin subtítulos se eliminan con él. De un reel eliminado solo queda en tu teléfono una nota con su fecha, para contar tus créditos del mes: desaparece cuando termina el mes. No los enviamos a ninguna parte, salvo el video original cuando pides rehacer el reel o reintentarlo (con el estilo y, si lo hay, el logo), y se eliminan todos cuando desinstalas la app.</li>
+  <li>En tu teléfono se quedan tus reels con sus videos originales (para que puedas rehacerlos) y, en los reels editados por el servidor, una copia sin subtítulos con las palabras de los subtítulos (para que puedas corregirlos) y las fotos para la portada, tu estilo y un fotograma de tu último video con su silueta (para la vista previa del estilo). Puedes eliminar un reel cuando quieras con el botón «Eliminar»: su video original, la copia sin subtítulos y las fotos para la portada se eliminan con él. Las portadas que guardas en la galería se quedan ahí hasta que las elimines tú. De un reel eliminado solo queda en tu teléfono una nota con su fecha, para contar tus créditos del mes: desaparece cuando termina el mes. No los enviamos a ninguna parte, salvo el video original cuando pides rehacer el reel o reintentarlo (con el estilo y, si lo hay, el logo) y el fotograma que eliges para la portada, y se eliminan todos cuando desinstalas la app.</li>
 </ul>
 <h2>Edad</h2>
 <p>ReelDone es solo para personas de 18 años o más.</p>

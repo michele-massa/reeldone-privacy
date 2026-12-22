@@ -34,6 +34,7 @@
   <li>O texto do que você diz, extraído do vídeo para as legendas.</li>
   <li>O estilo que você escolhe: fontes, cores, cortes, voz, efeitos.</li>
   <li>O seu logo, se você colocar no reel, e o título, se você mesmo escrever.</li>
+  <li>O quadro do reel que você escolhe para a capa, se quiser uma foto diferente das sugeridas.</li>
   <li>Os dados técnicos necessários para o serviço funcionar, como o seu endereço IP e o horário de cada solicitação.</li>
   <li>Uma conta anônima, que o app cria sozinho na primeira vez que você o abre: um código aleatório, sem nome nem email, que serve para reconhecer o seu celular e contar os créditos que você usa.</li>
   <li>Os dados da assinatura que o Google Play nos envia: o plano, os códigos da compra e do pedido, a data de vencimento e se você está no teste grátis. Nunca vemos os dados do seu cartão nem a sua conta Google.</li>
@@ -41,7 +42,7 @@
 <p>Você não precisa nos informar seu nome, e-mail ou número de telefone para usar o app.</p>
 <h2>Por que usamos esses dados</h2>
 <ul>
-  <li>Para editar o reel que você pede: cortes, legendas, título, legenda do post e os efeitos que você ativa. Esse é o serviço que você pediu (contrato, art. 6(1)(b) do GDPR).</li>
+  <li>Para editar o reel que você pede: cortes, legendas, título, legenda do post, capa e os efeitos que você ativa. Esse é o serviço que você pediu (contrato, art. 6(1)(b) do GDPR).</li>
   <li>Para gerenciar a sua assinatura e os seus créditos do mês (contrato).</li>
   <li>Para manter o serviço seguro e corrigir erros, usando só dados técnicos (legítimo interesse, art. 6(1)(f) do GDPR).</li>
 </ul>
@@ -49,22 +50,24 @@
 <h2>O seu rosto</h2>
 <p>O software identifica onde está o seu rosto na imagem só para enquadrar o vídeo, colocar o título abaixo do seu queixo e, se você escolher animações com você no círculo, manter você no círculo. Ele não reconhece quem você é e não guarda nenhum dado sobre o seu rosto.</p>
 <p>Se você ativar o fundo desfocado ou o bronzeado, o software no nosso servidor identifica o contorno da pessoa em cada quadro, só para desfocar o que está atrás e esquentar o tom da pele. Isso também não reconhece quem você é, e o contorno é apagado junto com o vídeo.</p>
+<p>Para a capa, o software no nosso servidor procura no vídeo os momentos em que você saiu melhor: ele vê se os seus olhos estão abertos, se você está olhando para a câmera, se está sorrindo e se a imagem está nítida. Desses quadros ele recorta a pessoa para colocar na capa. Se você mesmo escolher outro momento, o app envia ao servidor só aquele quadro. Isso também não reconhece quem você é e não serve para saber o que você sente.</p>
 <p>No seu celular, o app identifica o contorno da pessoa em um quadro do seu vídeo mais recente só para mostrar o fundo desfocado e o bronzeado na prévia. Quem faz isso é o seu celular: a imagem não é enviada para ninguém.</p>
 <h2>Quem mais trata os dados em nosso nome</h2>
 <ul>
   <li>Hetzner Online GmbH, o fornecedor dos servidores onde a edição acontece, localizados na União Europeia.</li>
-  <li>Anthropic, cujo modelo Claude escreve o título e a legenda do post. Ela só recebe o texto do que você diz (e o título, se você mesmo escrever), nunca o vídeo ou a sua voz. A Anthropic tem sede nos Estados Unidos: a transferência se baseia nas cláusulas contratuais padrão aprovadas pela Comissão Europeia, e os dados enviados dessa forma não são usados para treinar os modelos dela.</li>
+  <li>Anthropic, cujo modelo Claude escreve o título, a legenda do post e as frases da capa. Ela só recebe o texto do que você diz (e o título, se você mesmo escrever), nunca o vídeo ou a sua voz. A Anthropic tem sede nos Estados Unidos: a transferência se baseia nas cláusulas contratuais padrão aprovadas pela Comissão Europeia, e os dados enviados dessa forma não são usados para treinar os modelos dela.</li>
   <li>Google, para a assinatura pelo Google Play, de acordo com a política de privacidade do Google.</li>
   <li>Google, para a ferramenta que identifica o contorno no seu celular (ML Kit): ela não recebe a imagem, só dados técnicos sobre o uso da ferramenta, como o modelo do celular, a versão do app, os tempos e os erros.</li>
 </ul>
 <p>A transcrição é feita no nosso próprio servidor: a sua voz não vai para mais ninguém.</p>
 <h2>Por quanto tempo guardamos os dados</h2>
 <ul>
-  <li>Os vídeos e os reels (com a cópia sem legendas e as palavras das legendas) ficam no servidor só durante a edição: nós os apagamos assim que o reel chega ao seu celular (ou assim que a edição falha) e, de qualquer forma, em até 7 dias se você não baixar o reel.</li>
+  <li>Os vídeos e os reels (com a cópia sem legendas, as palavras das legendas e as fotos para a capa) ficam no servidor só durante a edição: nós os apagamos assim que o reel chega ao seu celular (ou assim que a edição falha) e, de qualquer forma, em até 7 dias se você não baixar o reel.</li>
   <li>O texto do que você diz, o título, o logo e as escolhas de edição são apagados junto com o vídeo. Já a Anthropic guarda por 30 dias o texto que recebe e a resposta do modelo dela, por motivos de segurança, e depois os apaga automaticamente. Só os guarda por mais tempo se os controles automáticos dela sinalizarem um possível abuso ou se a lei exigir.</li>
+  <li>O quadro que você escolhe para a capa é apagado do servidor assim que a foto fica pronta, depois de poucos segundos.</li>
   <li>Os dados técnicos são apagados depois de 30 dias.</li>
   <li>A conta anônima, os créditos usados e os dados da assinatura ficam guardados enquanto você usar o ReelDone, porque servem para contar os créditos e reconhecer a assinatura. Se quiser que os apaguemos, escreva para <a href="mailto:info@bluetechlab.it">info@bluetechlab.it</a> com o código da conta que aparece no Perfil do app: apagamos a conta e todos os reels dela. Fica só o número de créditos já usados com a assinatura, junto do número do pedido da compra; nas cópias de segurança os dados somem em até 14 dias. A assinatura se cancela no Google Play.</li>
-  <li>Ficam no seu celular os seus reels com os vídeos originais (para você poder refazê-los) e, nos reels editados pelo servidor, uma cópia sem legendas com as palavras das legendas (para você poder corrigi-las), o seu estilo e um quadro do seu vídeo mais recente com o contorno (para a prévia do estilo). Você pode excluir um reel quando quiser com o botão “Excluir”: o vídeo original e a cópia sem legendas são apagados junto com ele. De um reel excluído, fica no seu celular só uma anotação com a data, para contar os seus créditos do mês: ela some quando o mês acaba. Não enviamos nada disso para lugar nenhum, exceto o vídeo original quando você pede para refazer o reel ou tentar de novo (com o estilo e, se houver, o logo), e tudo é apagado quando você desinstala o app.</li>
+  <li>Ficam no seu celular os seus reels com os vídeos originais (para você poder refazê-los) e, nos reels editados pelo servidor, uma cópia sem legendas com as palavras das legendas (para você poder corrigi-las) e as fotos para a capa, o seu estilo e um quadro do seu vídeo mais recente com o contorno (para a prévia do estilo). Você pode excluir um reel quando quiser com o botão “Excluir”: o vídeo original, a cópia sem legendas e as fotos para a capa são apagados junto com ele. As capas que você salva na galeria ficam lá até você apagar. De um reel excluído, fica no seu celular só uma anotação com a data, para contar os seus créditos do mês: ela some quando o mês acaba. Não enviamos nada disso para lugar nenhum, exceto o vídeo original quando você pede para refazer o reel ou tentar de novo (com o estilo e, se houver, o logo) e o quadro que você escolhe para a capa, e tudo é apagado quando você desinstala o app.</li>
 </ul>
 <h2>Idade</h2>
 <p>O ReelDone é só para pessoas com 18 anos ou mais.</p>
